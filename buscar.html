@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Buscar Cliente</title>
+<link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Buscar Cliente</h2>
+
+    <input type="text" id="busca" placeholder="Digite o nome">
+
+    <button onclick="buscar()">Buscar</button>
+    <button onclick="sair()">Voltar</button>
+
+    <div id="resultado"></div>
+</div>
+<script>
+function sair(){
+    localStorage.removeItem("logado");
+    window.location.href = "home.html";
+}
+</script>
+<script src="buscar.js"></script>
+
+</body>
+</html>

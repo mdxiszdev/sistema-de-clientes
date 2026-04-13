@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Clientes</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-box">
+    <h2>Login</h2>
+    <p>insira seu login</p>
+    <input type="text" id="user" placeholder="Usuário">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button onclick="entrar()">Entrar</button>
+
+    <script>
+    function entrar() {
+    let user = document.getElementById("user").value;
+    let senha = document.getElementById("senha").value;
+
+    if(user === "admin" && senha === "1234"){
+        localStorage.setItem("logado", "true");
+        window.location.href = "home.html";
+    } else {
+        alert("Erro no login!");
+    }
+}
+</script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Lista de Clientes</title>
+<link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<div class="box">
+    <h2>CLIENTES CADASTRADOS</h2>
+
+    <div id="lista"></div>
+
+    <button onclick="sair()">Voltar</button>
+</div>
+
+<script>
+function sair(){
+    localStorage.removeItem("logado");
+    window.location.href = "home.html";
+}
+</script>
+
+<script src="lista.js"></script>
+
+</body>
+</html>

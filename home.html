@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Clientes</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+<div class="box">
+    <h2>SISTEMA DE CLIENTES</h2>
+
+    <div class="botoes">
+        <button onclick="irCadastro()">Cadastrar</button>
+        <button onclick="irLista()">Listar</button>
+        <button onclick="irBusca()">Buscar</button>
+        <button onclick="sair()">Sair</button>
+    </div>
+
+    <div id="lista"></div>
+</div>
+
+<script src="home.js"></script>
+
+<script>
+function irCadastro() {
+    window.location.href = "cadastro.html";
+}
+
+function irLista() {
+    window.location.href = "lista.html";
+}
+
+function irBusca() {
+    window.location.href = "buscar.html";
+}
+
+function sair(){
+    localStorage.removeItem("logado");
+    window.location.href = "index.html";
+}
+</script>
+</body>
+</html>
